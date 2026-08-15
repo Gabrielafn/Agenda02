@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Colaborador</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f3c5b;
+            margin-bottom: 10px;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #1f3c5b;
+        }
+
+        .botao {
+            width: 100%;
+            padding: 12px;
+            background-color: #1f3c5b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .botao:hover {
+            background-color: #162d45;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Colaborador</h1>
+
+        <p class="subtitulo">
+            Preencha os dados abaixo para participar do nosso processo de seleção.
+        </p>
+
+        <form id="form1" name="form1" method="post" action="processaCadastro.php">
+
+            <label for="nome">Nome completo</label>
+            <input name="nome" type="text" id="nome" placeholder="Digite seu nome completo">
+
+            <label for="idade">Idade</label>
+            <input name="idade" type="text" id="idade" placeholder="Digite sua idade">
+
+            <label for="profissao">Profissão</label>
+            <input name="profissao" type="text" id="profissao" placeholder="Digite sua profissão">
+
+            <label for="salario">Pretensão salarial</label>
+            <input name="salario" type="text" id="salario" placeholder="Informe o valor pretendido">
+
+            <label for="experiencia">Experiência profissional</label>
+            <textarea name="experiencia" id="experiencia" rows="5"
+                placeholder="Conte um pouco sobre sua experiência profissional"></textarea>
+
+            <input class="botao" name="Enviar" type="submit" id="enviar" value="Enviar cadastro">
+
+        </form>
+    </div>
+</body>
+
+</html>
